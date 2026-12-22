@@ -5,7 +5,8 @@ import BlogCard from "../components/common/BlogCard.jsx";
 import CallToAction from "../components/common/CallToAction.jsx";
 
 export default function Blogs() {
-  usePageTitle("Blogs");
+  // usePageTitle("Blogs");
+    usePageTitle("Blogs", "Simple, helpful guides on what to do after a death, freezer boxes, body transportation, last rites and more.");
   return (
     <>
       <PageBanner title="Blogs" subtitle="Guides and information for families." crumbs={[{ label: "Blogs" }]} />

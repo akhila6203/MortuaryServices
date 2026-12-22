@@ -5,7 +5,8 @@ import ServiceRow from "../components/common/ServiceRow.jsx";
 import CallToAction from "../components/common/CallToAction.jsx";
 
 export default function Services() {
-  usePageTitle("Our Services");
+  // usePageTitle("Our Services");
+    usePageTitle("Our Services", "All our services in Hyderabad: freezer box on rent, ambulance and hearse, outstation body transportation, embalming, funeral arrangements and more.");
   return (
     <>
       <PageBanner

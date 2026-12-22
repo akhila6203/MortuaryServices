@@ -8,7 +8,7 @@ import { SERVICES } from "./services.js";
 export const SITE = {
   name: "MortuaryServices",
   tagline: "Dignity, care and prompt service in every difficult hour",
-  email: "info@mortuaryservices.com", // <-- change to your real email
+  email: "rajesh.maniraj666@gmail.com",
   address: "Ameerpet, Hyderabad, Telangana",
   mapEmbed: "https://www.google.com/maps?q=Ameerpet,Hyderabad&output=embed",
 

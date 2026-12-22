@@ -35,6 +35,7 @@ export default function HeroSlider({ slides = SLIDES }) {
     >
       {slides.map((slide, i) => {
         const active = i === index;
+         const Heading = i === 0 ? "h1" : "h2"; // one h1 on the home page
         return (
           <div
             key={slide.id}
@@ -47,7 +48,8 @@ export default function HeroSlider({ slides = SLIDES }) {
             {/* image: top on mobile, right side (slanted edge) on large screens */}
             <img
               src={slide.image}
-              alt=""
+              // alt=""
+             alt={slide.title}
               style={{ objectPosition: slide.imagePosition }}
               className="absolute left-0 top-0 h-48 w-full object-cover sm:h-56 md:left-auto md:right-0 md:h-full md:w-[48%] md:[clip-path:polygon(14%_0,100%_0,100%_100%,0_100%)] lg:w-[54%]"
             />
@@ -55,7 +57,8 @@ export default function HeroSlider({ slides = SLIDES }) {
 
             <div className="container-x relative flex h-full items-start pt-[13.5rem] sm:pt-[15rem] md:items-center md:pt-0">
               <div key={active ? `a-${slide.id}` : `i-${slide.id}`} className={`max-w-xl pb-14 md:max-w-[52%] md:pb-8 lg:max-w-[46%] lg:pl-10 ${active ? "animate-fade-up motion-reduce:animate-none" : ""}`}>
-                <h2 className="text-2xl font-semibold leading-[1.2] !text-white sm:text-3xl xl:text-4xl">{slide.title}</h2>
+                <Heading className="text-2xl font-semibold leading-[1.2] !text-white sm:text-3xl xl:text-4xl">{slide.title}</Heading>               
+                {/* <h2 className="text-2xl font-semibold leading-[1.2] !text-white sm:text-3xl xl:text-4xl">{slide.title}</h2> */}
                 <p className="mt-3 line-clamp-3 text-base leading-relaxed text-white/90 md:line-clamp-none md:text-lg">{slide.text}</p>
                 <div className="mt-5 flex flex-wrap gap-3">
                   <a href={telLink(SITE.phoneMain)} className="btn-primary">

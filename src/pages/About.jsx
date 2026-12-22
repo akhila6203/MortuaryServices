@@ -29,7 +29,8 @@ const DO_POINTS = [
 ];
 
 export default function About() {
-  usePageTitle("About Us");
+  // usePageTitle("About Us");
+    usePageTitle("About Us", "About MortuaryServices, Hyderabad: our team, our values and how we support families with freezer box, ambulance and funeral services, 24 hours a day.");
   return (
     <>
       <PageBanner

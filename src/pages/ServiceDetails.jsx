@@ -12,7 +12,8 @@ import NotFound from "./NotFound.jsx";
 export default function ServiceDetails() {
   const { id } = useParams();
   const service = SERVICES.find((s) => s.id === id);
-  usePageTitle(service ? service.title : "Service not found");
+  // usePageTitle(service ? service.title : "Service not found");
+    usePageTitle(service ? service.title : "Service not found", service ? service.short : undefined);
 
   if (!service) return <NotFound />;
   const Icon = service.icon;

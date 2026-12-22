@@ -6,7 +6,8 @@ import Lightbox from "../components/gallery/Lightbox.jsx";
 import CallToAction from "../components/common/CallToAction.jsx";
 
 export default function Gallery() {
-  usePageTitle("Gallery");
+  // usePageTitle("Gallery");
+    usePageTitle("Gallery", "Photos of our freezer boxes, mortuary vans, ambulances and funeral arrangements in Hyderabad.");
   const [filter, setFilter] = useState("All");
   const [openIndex, setOpenIndex] = useState(null);
 

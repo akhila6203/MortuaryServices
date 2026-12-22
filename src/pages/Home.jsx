@@ -10,7 +10,9 @@ import BlogsPreview from "../components/home/BlogsPreview.jsx";
 import CallToAction from "../components/common/CallToAction.jsx";
 
 export default function Home() {
-  usePageTitle();
+  // usePageTitle();
+    usePageTitle(null, 
+      "MortuaryServices - 24/7 dead body freezer box on rent, ambulance and hearse, outstation body transportation, embalming and funeral arrangements all over Hyderabad.");
   return (
     <>
       <HeroSlider />

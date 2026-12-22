@@ -10,7 +10,8 @@ import NotFound from "./NotFound.jsx";
 export default function BlogDetails() {
   const { slug } = useParams();
   const post = BLOGS.find((b) => b.slug === slug);
-  usePageTitle(post ? post.title : "Blog not found");
+  // usePageTitle(post ? post.title : "Blog not found");
+    usePageTitle(post ? post.title : "Blog not found", post ? post.excerpt : undefined);
 
   if (!post) return <NotFound />;
   // right side list: up to 5 other articles (image + heading only)
@@ -57,32 +58,15 @@ export default function BlogDetails() {
                 {more.map((p) => (
                   <li key={p.slug}>
                     <Link to={`/blogs/${p.slug}`} className="group flex items-center gap-4">
-                      <img src={p.image} alt="" loading="lazy" className="h-20 w-24 shrink-0 rounded-xl object-cover sm:h-24 sm:w-28" />
+                    <img src={p.image} alt={p.title} loading="lazy" className="h-20 w-24 shrink-0 rounded-xl object-cover sm:h-24 sm:w-28" />
+                      {/* <img src={p.image} alt="" loading="lazy" className="h-20 w-24 shrink-0 rounded-xl object-cover sm:h-24 sm:w-28" /> */}
                       <span className="font-semibold leading-snug text-navy-800 group-hover:text-brand-600">{p.title}</span>
                     </Link>
                   </li>
                 ))}
               </ul>
             </div>
-            {/* <div className="rounded-2xl bg-navy-800 p-6 text-white">
-              <h2 className="text-2xl font-semibold !text-white">Need help now?</h2>
-              <p className="mt-2 text-white/85">Call us any time, day or night.</p>
-              <a href={telLink(SITE.phoneMain)} className="btn-primary mt-5 w-full">
-                <Phone size={20} /> {formatPhone(SITE.phoneMain)}
-              </a>
-            </div> */}
-            {/* <div className="rounded-2xl bg-navy-800 p-6 text-white">
-  <h2 className="text-2xl font-semibold !text-white">Need help now?</h2>
-  <p className="mt-2 text-white/85">Call us any time, day or night.</p>
-
-  <a href={telLink(SITE.phoneMain)} className="btn-primary mt-5 w-full">
-    <Phone size={20} /> {formatPhone(SITE.phoneMain)}
-  </a>
-
-  <a href={telLink(SITE.phoneAlt)} className="btn-primary mt-3 w-full">
-    <Phone size={20} /> {formatPhone(SITE.phoneAlt)}
-  </a>
-</div> */}
+            
 <div className="rounded-2xl bg-navy-800 p-6 text-white">
   <h2 className="text-2xl font-semibold !text-white">
     Need help now?
